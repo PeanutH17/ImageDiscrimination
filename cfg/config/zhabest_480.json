@@ -1,0 +1,16 @@
+{
+    "DEVICE": 0,
+    "MODEL_PATH": "/code/ImageDiscrimination/cfg/engine/zhabest_480.engine",
+    "CLASS_NAME_TXT": "/code/ImageDiscrimination/cfg/classnames/zhabest_480.txt",
+    "HTTP_PATH": "/",
+    "SAVE_PATH": "/code/DetectorInference/test/http",
+    "URL_SAVE_PATH": "127.0.0.1/test",
+    "FONT": "/code/DetectorInference/cfg/simhei.ttf",
+    "THRESHOLD": {
+        "daozha_open": 0.3,
+        "daozha_close": 0.3,
+        "dz_yc": 1.25,
+        "fzp_on": 1.25,
+        "fzp_off": 1.25
+    }
+}

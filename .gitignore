@@ -1,0 +1,17 @@
+**/build
+**/*.jpg
+#**/*.png
+**/*.o
+**/cmake-build-debug/
+**/.clion*
+**/.qmake.stash
+**/.idea
+
+test/
+*.o
+*.jpg
+cmake-build-*/
+.clion*
+.qmake.stash
+*.onnx
+*.avi
